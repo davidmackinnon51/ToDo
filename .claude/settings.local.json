@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new:*)",
+      "Bash(dotnet add:*)",
+      "Bash(dotnet list:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet tool:*)",
+      "Bash(dotnet ef:*)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet test:*)",
+      "Bash(npm create:*)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Read(//c/Users/david/AppData/Local/Programs/**)",
+      "Bash(powershell.exe -Command \"Get-Command node | Select-Object -ExpandProperty Source\")",
+      "Read(//c//**)",
+      "Read(//c/Users/david/**)",
+      "Read(//c/Users/david/AppData/Roaming/**)",
+      "Bash(cmd /c \"npm --version\")",
+      "Bash(cmd /c \"node --version\")",
+      "Bash(cmd /c \"where npm 2>&1 & where node 2>&1\")",
+      "Bash(winget install:*)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npm --version)",
+      "Bash(npm install:*)",
+      "Bash(npx vitest:*)",
+      "Bash(npx tsc:*)",
+      "Bash(taskkill /PID 18840 /F)",
+      "Bash(powershell.exe -Command \"Stop-Process -Id 18840 -Force\")"
+    ]
+  }
+}

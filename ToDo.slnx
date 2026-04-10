@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ToDo.API/ToDo.API.csproj" />
+  <Project Path="ToDo.Tests/ToDo.Tests.csproj" />
+</Solution>
